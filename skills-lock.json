@@ -373,6 +373,12 @@
       "skillPath": "skills/unreal/unreal-behavior-trees/SKILL.md",
       "computedHash": "a8063c4f770d62f1ca5d2c810539b963d1b92851003b5e6c132059861d007d01"
     },
+    "unreal-blueprint-codegen": {
+      "source": "maystudios/claude-skills",
+      "sourceType": "github",
+      "skillPath": "unreal-blueprint-codegen/SKILL.md",
+      "computedHash": "349d9c84489af15d219aa3bff8b6591c4d4a609af8aa20d6a081e2526e12f46c"
+    },
     "unreal-blueprints": {
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
       "sourceType": "github",
